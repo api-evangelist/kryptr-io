@@ -1,4 +1,4 @@
-# kryptr.io crypto wallets
+# kryptr.io
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,27 +66,137 @@
 
 kryptr.io provides multi‑currency crypto wallets accessible via a robust API. Developers can create wallets, manage seed phrases, query balances, initiate deposits and transfers, and receive signed webhooks across eleven networks including Bitcoin and TON. The platform emphasizes security, simplicity, and extensive documentation for integrating crypto payments into applications.
 
-**Areas:** Company · Crypto · Wallet · API · Payments
+**Areas:** Cryptocurrency · Wallets · Payments · Crypto Wallet · API · Multi‑Chain · Developer Tools
 
-## kryptr.io crypto wallets on APIs.io
+## kryptr.io on APIs.io
 
-Everything profiled for kryptr.io crypto wallets is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kryptr-io/](https://apis.io/providers/kryptr-io/)** — or go straight to one of the APIs or properties below.
+Everything profiled for kryptr.io is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kryptr-io/](https://apis.io/providers/kryptr-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [kryptr.io Dashboard API](https://apis.io/apis/kryptr-io/kryptr-io-dashboard-api/) — JWT bearer auth: the web app
+- [kryptr.io Dashboard wallets API](https://apis.io/apis/kryptr-io/kryptr-io-dashboard-wallets-api/) — The same wallet operations for the web app (JWT)
+- [kryptr.io Public API](https://apis.io/apis/kryptr-io/kryptr-io-public-api/) — No authentication required
+- [kryptr.io Swaps API](https://apis.io/apis/kryptr-io/kryptr-io-swaps-api/) — Exchanging one asset of a wallet for another (THORChain, LI.FI; SideShift when no protocol quotes)
+- [kryptr.io Transfers API](https://apis.io/apis/kryptr-io/kryptr-io-transfers-api/) — Sending funds from a wallet
+- [kryptr.io Wallets API](https://apis.io/apis/kryptr-io/kryptr-io-wallets-api/) — Multi-currency seed wallets (Merchant API, HMAC-signed)
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Kryptr Io Webhooks](https://apis.io/asyncapis/kryptr-io/kryptr-io-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [kryptr.io Agentic Access](https://apis.io/agentic-access/kryptr-io/kryptr-io-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [FeeQuote](https://apis.io/schemas/kryptr-io/kryptr-io-fee-quote/)
+- [Rule](https://apis.io/schemas/kryptr-io/kryptr-io-rule/)
+- [RulePreviewRequest](https://apis.io/schemas/kryptr-io/kryptr-io-rule-preview-request/)
+- [Swap](https://apis.io/schemas/kryptr-io/kryptr-io-swap/)
+- [Transfer](https://apis.io/schemas/kryptr-io/kryptr-io-transfer/)
+- [Wallet](https://apis.io/schemas/kryptr-io/kryptr-io-wallet/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Kryptr Io Context](https://apis.io/jsonld/kryptr-io/kryptr-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [kryptr.io API Rules](https://apis.io/rules/kryptr-io/kryptr-io-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [kryptr.io Authentication](https://apis.io/security/kryptr-io/kryptr-io-authentication/)
+- [kryptr.io Domain Security](https://apis.io/security/kryptr-io/kryptr-io-domain-security/)
+- [kryptr.io Vulnerability Disclosure](https://apis.io/security/kryptr-io/kryptr-io-vulnerability-disclosure/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://kryptr.io/)
+- [API reference](https://kryptr.io/llms.txt)
+- [Blog](https://kryptr.io/blog/)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/kryptr-io/](https://apis.io/providers/kryptr-io/).
+**Kin Score 4.7** — minimal · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 42.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 14.2** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kryptr-io/](https://apis.io/providers/kryptr-io/).
 
 ## How this profile is made
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for kryptr.io crypto wallets: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for kryptr.io: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
